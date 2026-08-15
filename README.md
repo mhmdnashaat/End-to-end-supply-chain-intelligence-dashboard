@@ -218,6 +218,7 @@ supply-chain-intelligence-dashboard/
 │
 ├── PowerBI/
 │   └── Dashboard files
+
 │[SupplyChainDWH_Dashboard.pdf](https://github.com/user-attachments/files/31106532/SupplyChainDWH_Dashboard.pdf)
 
 ├── Documentation/
@@ -240,4 +241,4 @@ Mohamed Nashaat
 
 Data Analyst | SQL | Power BI | Excel | Python
 
-LinkedIn
+LinkedIn https://www.linkedin.com/in/mohamed-nashaat-47b685321/?locale=en
